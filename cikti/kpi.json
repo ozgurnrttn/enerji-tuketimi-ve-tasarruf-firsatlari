@@ -1,0 +1,201 @@
+{
+ "liste": [
+  {
+   "ad": "Toplam tüketim (2016)",
+   "formul": "E_{yıl} = \\sum_{t=1}^{8784} E_t",
+   "deger": 297.4,
+   "birim": "GWh",
+   "not": "2016 artık yıl: 8 784 saat. 138 geçerli sayacın toplamı.",
+   "grup": "hacim"
+  },
+  {
+   "ad": "Toplam tüketim (2017)",
+   "formul": "E_{yıl} = \\sum_{t=1}^{8760} E_t",
+   "deger": 294.4,
+   "birim": "GWh",
+   "not": "2016'ya göre %-1.0. Ham değişim; hava düzeltmesi için bkz. baz çizgisi.",
+   "grup": "hacim"
+  },
+  {
+   "ad": "Alan başına tüketim (EUI)",
+   "formul": "EUI = \\dfrac{E_{yıl}}{A_{brüt}}",
+   "deger": 172.8,
+   "birim": "kWh/m²·yıl",
+   "not": "İki yılın ortalaması  1 712 235 m² brüt alana bölündü.",
+   "grup": "hacim"
+  },
+  {
+   "ad": "Ortalama saatlik yük",
+   "formul": "\\bar{P} = \\dfrac{\\sum E_t}{N}",
+   "deger": 33.7,
+   "birim": "MWh/saat",
+   "not": "17 544 saatin ortalaması.",
+   "grup": "hacim"
+  },
+  {
+   "ad": "Tepe saatlik yük",
+   "formul": "P_{maks} = \\max_t E_t",
+   "deger": 64.3,
+   "birim": "MWh/saat",
+   "not": "Tek bir saatin en yüksek değeri. Güç (kW) talebi veride olmadığı için tepe güç bedeli hesaplanamaz.",
+   "grup": "yogunluk"
+  },
+  {
+   "ad": "Yoğun saat tüketimi",
+   "formul": "E_{yoğun} = \\sum_{t \\in Y_{10}} E_t \\;/\\; \\sum_t E_t",
+   "deger": 14.8,
+   "birim": "%",
+   "not": "En yoğun %10 saatin (1 754 saat) toplam içindeki payı. Düz bir yük eğrisinde bu oran %10 olurdu.",
+   "grup": "yogunluk"
+  },
+  {
+   "ad": "Yük faktörü",
+   "formul": "LF = \\dfrac{\\bar{P}}{P_{maks}}",
+   "deger": 0.524,
+   "birim": "oran",
+   "not": "1'e yakın = düz yük eğrisi. Tepe yükü p99 alınırsa 0.595.",
+   "grup": "yogunluk"
+  },
+  {
+   "ad": "Taban yük",
+   "formul": "P_{taban} = \\mathrm{medyan}\\,\\{E_t : t \\in \\text{hafta içi } 00{:}00\\text{–}04{:}59\\}",
+   "deger": 26.4,
+   "birim": "MWh/saat",
+   "not": "Kampüs boşken çekilen yük. Hafta içi gece medyanı.",
+   "grup": "yogunluk"
+  },
+  {
+   "ad": "Taban yük payı",
+   "formul": "\\rho_{taban} = \\dfrac{P_{taban} \\times 8760}{E_{yıl}}",
+   "deger": 78.3,
+   "birim": "%",
+   "not": "Yıllık tüketimin ne kadarı, hiç kimse binada yokken de akacak olan yük. Bu raporun en önemli tek sayısı.",
+   "grup": "yogunluk"
+  },
+  {
+   "ad": "Tepe / taban oranı",
+   "formul": "\\dfrac{P_{tepe}}{P_{taban}}",
+   "deger": 1.48,
+   "birim": "oran",
+   "not": "Hafta içi medyan profilin tepesi, gece tabanına bölündü.",
+   "grup": "yogunluk"
+  },
+  {
+   "ad": "Mesai dışı tüketim payı",
+   "formul": "\\rho_{mesai dışı} = \\dfrac{\\sum_{t \\notin M} E_t}{\\sum_t E_t}",
+   "deger": 54.7,
+   "birim": "%",
+   "not": "Mesai = hafta içi 08:00–20:59 (ölçümden türetildi). Yılın %61'i mesai dışı.",
+   "grup": "calisma"
+  },
+  {
+   "ad": "Hafta sonu / hafta içi oranı",
+   "formul": "\\dfrac{\\mathrm{medyan}\\,E_{hafta sonu}}{\\mathrm{medyan}\\,E_{hafta içi}}",
+   "deger": 84.0,
+   "birim": "%",
+   "not": "Kampüs hafta sonu kapalıyken bile hafta içi yükünün bu kadarını çekiyor.",
+   "grup": "calisma"
+  },
+  {
+   "ad": "Boş saat yük oranı (NOLR)",
+   "formul": "NOLR = \\dfrac{\\mathrm{medyan}\\,E_{hafta sonu\\,gece}}{\\mathrm{medyan}\\,E_{hafta içi\\,gündüz}}",
+   "deger": 67.1,
+   "birim": "%",
+   "not": "Binanın tamamen boş olduğu saatlerin, en dolu olduğu saatlere oranı. İyi işletilen bir kampüste %40–50 beklenir.",
+   "grup": "calisma"
+  },
+  {
+   "ad": "Soğutma duyarlılığı",
+   "formul": "\\beta_{soğutma} = \\dfrac{\\partial E}{\\partial CDH},\\quad CDH_t = \\max(T_t - 18,\\,0)",
+   "deger": 1332.0,
+   "birim": "kWh/°C·saat",
+   "not": "18 °C üzerindeki her bir derece-saat, kampüse bu kadar ek elektrik yüklüyor.",
+   "grup": "hava"
+  },
+  {
+   "ad": "Isıtma duyarlılığı (elektrik)",
+   "formul": "\\beta_{ısıtma} = \\dfrac{\\partial E}{\\partial HDH},\\quad HDH_t = \\max(18 - T_t,\\,0)",
+   "deger": -68.0,
+   "birim": "kWh/°C·saat",
+   "not": "<strong>Negatif</strong>: hava soğudukça elektrik azalıyor. Kampüste kayda değer elektrikli ısıtma yok; ısıtma buharla yapılıyor, soğudukça yalnızca artakalan soğutma yükü çekiliyor. Tasarruf araması bu yüzden ısıtmaya değil soğutmaya ve taban yüke odaklandı.",
+   "grup": "hava"
+  },
+  {
+   "ad": "Sıcaklık–yük korelasyonu",
+   "formul": "r(E_t,\\,T_t)",
+   "deger": 0.585,
+   "birim": "Pearson r",
+   "not": "Pozitif: yük yazın artıyor. Ham korelasyon; çalışma saati etkisinden arındırılmamış.",
+   "grup": "hava"
+  },
+  {
+   "ad": "Bina EUI medyanı",
+   "formul": "\\mathrm{medyan}_b\\;\\dfrac{E_{b,yıl}}{A_b}",
+   "deger": 108.0,
+   "birim": "kWh/m²·yıl",
+   "not": "138 bina. En düşük 4, en yüksek 1122.",
+   "grup": "bina"
+  },
+  {
+   "ad": "Bina EUI açıklığı (p90/p10)",
+   "formul": "\\dfrac{EUI_{p90}}{EUI_{p10}}",
+   "deger": 6.2,
+   "birim": "kat",
+   "not": "Aynı kampüste, aynı iklimde. Açıklığın tamamı verimsizlik değil: kullanım tipi ve çalışma saati farkları da burada.",
+   "grup": "bina"
+  },
+  {
+   "ad": "İlk %10 binanın tüketim payı",
+   "formul": "\\dfrac{\\sum_{b \\in \\text{en büyük }10\\%} E_b}{\\sum_b E_b}",
+   "deger": 46.7,
+   "birim": "%",
+   "not": "13 bina. Müdahale önceliklendirmesi bu yüzden bina sayısına değil, tüketim payına göre yapıldı.",
+   "grup": "bina"
+  }
+ ],
+ "olcelemez": [
+  [
+   "Parasal tasarruf (₺ / $)",
+   "\\text{Tasarruf} \\times \\text{birim fiyat}",
+   "Veride hiçbir tarife yok. Bu rapor tasarrufu yalnızca kWh cinsinden verir."
+  ],
+  [
+   "Tepe güç (kW) bedeli",
+   "P_{kW}^{maks} \\times \\text{güç bedeli}",
+   "Saatlik enerji var, anlık güç yok. 15 dakikalık tepe güç ölçülemez."
+  ],
+  [
+   "Uç kullanım dağılımı",
+   "E_{aydınlatma},\\,E_{HVAC},\\,E_{fiş}",
+   "Alt sayaç yok. Bir binanın yükünün hangi sistemden geldiği bilinemez."
+  ],
+  [
+   "Konfor etkisi",
+   "\\Delta T_{iç},\\;\\text{şikâyet sayısı}",
+   "İç ortam ölçümü yok. Bir düşüşün verimlilikten mi konfordan feragatten mi geldiği ayırt edilemez."
+  ],
+  [
+   "Karbon etkisi",
+   "E \\times \\text{şebeke emisyon faktörü}",
+   "Şebeke emisyon faktörü veride yok; sahanın hangi ülkede olduğu bile açıklanmamış."
+  ],
+  [
+   "Yatırım geri dönüşü",
+   "\\dfrac{\\text{Yatırım}}{\\text{Yıllık tasarruf} \\times \\text{fiyat}}",
+   "Ne ekipman maliyeti ne fiyat var. Öneriler bu yüzden parayla değil, <em>uygulama zorluğuyla</em> sıralandı."
+  ]
+ ],
+ "ozet": {
+  "gwh_2016": 297.4,
+  "gwh_2017": 294.4,
+  "eui": 172.8,
+  "sqm": 1712235,
+  "taban_pay": 78.3,
+  "taban": 26.4,
+  "tepe": 64.3,
+  "bina": 138,
+  "eui_min": 4,
+  "eui_maks": 1122,
+  "degisim": -1.0
+ }
+}

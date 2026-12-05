@@ -1,0 +1,780 @@
+{
+ "saha": {
+  "ad": "Hog",
+  "bina": 163,
+  "sqm": 1951391,
+  "tz": "US/Central",
+  "sqm_medyan": 8348,
+  "sqm_min": 756,
+  "sqm_maks": 80038,
+  "yil_bilinen": 0,
+  "yil_medyan": null
+ },
+ "secim": {
+  "aday_saha": 19,
+  "secilen": "Hog",
+  "elenen_ornek": {
+   "saha": "Eagle",
+   "tepe_gece": 1.22,
+   "sabah_rampa": 1.07,
+   "neden": "çalışma saati basamağı yok"
+  },
+  "olcut": [
+   "ölçüm kapsamı ≥ %95",
+   "tepe/gece ≥ 1,4",
+   "hafta sonu/hafta içi ≤ 0,90",
+   "en az iki ek yakıt"
+  ]
+ },
+ "hava": {
+  "sicaklik_eksik": 4,
+  "min": -28.9,
+  "maks": 35.6,
+  "ort": 9.6,
+  "doldurulan": 4,
+  "kalan_eksik": 0
+ },
+ "temizlik": {
+  "sayac": 152,
+  "hucre": 2666688,
+  "ham_olcum": 2502695,
+  "ham_doluluk": 93.9,
+  "basta_eksik": 163993,
+  "sifir": 0,
+  "negatif": 0,
+  "donuk": 6563,
+  "donuk_sayac": 28,
+  "asiri_uc": 4343,
+  "donuk_en_cok": [
+   [
+    "Hog_lodging_Edgar",
+    2204
+   ],
+   [
+    "Hog_warehouse_Rosanna",
+    739
+   ],
+   [
+    "Hog_other_Tobias",
+    490
+   ],
+   [
+    "Hog_office_Merilyn",
+    338
+   ],
+   [
+    "Hog_education_Beth",
+    240
+   ]
+  ],
+  "temiz_olcum": 2491789,
+  "temiz_doluluk": 93.4,
+  "cikarilan": 10906
+ },
+ "kirilma": {
+  "electricity": [],
+  "chilledwater": [
+   {
+    "sayac": "education_Janell",
+    "kat": 775
+   }
+  ],
+  "steam": [
+   {
+    "sayac": "education_Robert",
+    "kat": 2368
+   }
+  ]
+ },
+ "kayma": {
+  "sayi": 3,
+  "liste": [
+   {
+    "sayac": "office_Gustavo",
+    "m2016": 91.1,
+    "m2017": 721.3,
+    "oran": 7.9
+   },
+   {
+    "sayac": "office_Thomas",
+    "m2016": 41.0,
+    "m2017": 9.0,
+    "oran": 4.6
+   },
+   {
+    "sayac": "office_Rolando",
+    "m2016": 115.0,
+    "m2017": 436.0,
+    "oran": 3.8
+   }
+  ]
+ },
+ "kapsam": {
+  "esik": 80,
+  "gecerli": 138,
+  "elenen": 14,
+  "elenen_liste": [
+   {
+    "sayac": "assembly_Marilynn",
+    "kapsam": 0.0
+   },
+   {
+    "sayac": "assembly_Una",
+    "kapsam": 0.0
+   },
+   {
+    "sayac": "assembly_Arlie",
+    "kapsam": 0.0
+   },
+   {
+    "sayac": "parking_Joan",
+    "kapsam": 0.0
+   },
+   {
+    "sayac": "assembly_Annemarie",
+    "kapsam": 1.4
+   },
+   {
+    "sayac": "office_Judith",
+    "kapsam": 18.0
+   },
+   {
+    "sayac": "assembly_Edward",
+    "kapsam": 35.7
+   },
+   {
+    "sayac": "education_Darryl",
+    "kapsam": 37.9
+   },
+   {
+    "sayac": "office_Bryan",
+    "kapsam": 49.4
+   },
+   {
+    "sayac": "office_Concetta",
+    "kapsam": 57.8
+   }
+  ],
+  "gecerli_sqm": 1712235,
+  "gecerli_kapsam": 99.4
+ },
+ "dst": {
+  "damga_sayisi": 17544,
+  "eksik_saat": 0,
+  "tekrar_saat": 0,
+  "haftalik": [
+   {
+    "hafta": "2016-01-10",
+    "orta": 7.687
+   },
+   {
+    "hafta": "2016-01-17",
+    "orta": 7.703
+   },
+   {
+    "hafta": "2016-01-24",
+    "orta": 7.799
+   },
+   {
+    "hafta": "2016-01-31",
+    "orta": 7.825
+   },
+   {
+    "hafta": "2016-02-07",
+    "orta": 7.755
+   },
+   {
+    "hafta": "2016-02-14",
+    "orta": 7.743
+   },
+   {
+    "hafta": "2016-02-21",
+    "orta": 7.873
+   },
+   {
+    "hafta": "2016-02-28",
+    "orta": 7.824
+   },
+   {
+    "hafta": "2016-03-06",
+    "orta": 7.902
+   },
+   {
+    "hafta": "2016-03-13",
+    "orta": 7.888
+   },
+   {
+    "hafta": "2016-03-20",
+    "orta": 7.706
+   },
+   {
+    "hafta": "2016-03-27",
+    "orta": 7.78
+   },
+   {
+    "hafta": "2016-04-03",
+    "orta": 7.824
+   },
+   {
+    "hafta": "2016-04-10",
+    "orta": 7.851
+   },
+   {
+    "hafta": "2016-04-17",
+    "orta": 8.292
+   },
+   {
+    "hafta": "2016-04-24",
+    "orta": 8.634
+   },
+   {
+    "hafta": "2016-05-01",
+    "orta": 8.005
+   },
+   {
+    "hafta": "2016-05-08",
+    "orta": 8.635
+   },
+   {
+    "hafta": "2016-05-15",
+    "orta": 7.927
+   },
+   {
+    "hafta": "2016-05-22",
+    "orta": 8.694
+   },
+   {
+    "hafta": "2016-05-29",
+    "orta": 8.398
+   },
+   {
+    "hafta": "2016-06-05",
+    "orta": 8.418
+   },
+   {
+    "hafta": "2016-06-12",
+    "orta": 8.845
+   },
+   {
+    "hafta": "2016-06-19",
+    "orta": 7.841
+   },
+   {
+    "hafta": "2016-06-26",
+    "orta": 7.895
+   },
+   {
+    "hafta": "2016-07-03",
+    "orta": 8.237
+   },
+   {
+    "hafta": "2016-07-10",
+    "orta": 7.766
+   },
+   {
+    "hafta": "2016-07-17",
+    "orta": 7.041
+   },
+   {
+    "hafta": "2016-07-24",
+    "orta": 7.808
+   },
+   {
+    "hafta": "2016-07-31",
+    "orta": 7.804
+   },
+   {
+    "hafta": "2016-08-07",
+    "orta": 7.365
+   },
+   {
+    "hafta": "2016-08-14",
+    "orta": 7.366
+   },
+   {
+    "hafta": "2016-08-21",
+    "orta": 8.06
+   },
+   {
+    "hafta": "2016-08-28",
+    "orta": 8.975
+   },
+   {
+    "hafta": "2016-09-04",
+    "orta": 8.331
+   },
+   {
+    "hafta": "2016-09-11",
+    "orta": 8.971
+   },
+   {
+    "hafta": "2016-09-18",
+    "orta": 8.703
+   },
+   {
+    "hafta": "2016-09-25",
+    "orta": 7.467
+   },
+   {
+    "hafta": "2016-10-02",
+    "orta": 8.057
+   },
+   {
+    "hafta": "2016-10-09",
+    "orta": 7.901
+   },
+   {
+    "hafta": "2016-10-16",
+    "orta": 7.866
+   },
+   {
+    "hafta": "2016-10-23",
+    "orta": 7.765
+   },
+   {
+    "hafta": "2016-10-30",
+    "orta": 7.662
+   },
+   {
+    "hafta": "2016-11-06",
+    "orta": 8.115
+   },
+   {
+    "hafta": "2016-11-13",
+    "orta": 8.002
+   },
+   {
+    "hafta": "2016-11-20",
+    "orta": 7.838
+   },
+   {
+    "hafta": "2016-11-27",
+    "orta": 7.508
+   },
+   {
+    "hafta": "2016-12-04",
+    "orta": 7.81
+   },
+   {
+    "hafta": "2016-12-11",
+    "orta": 7.861
+   },
+   {
+    "hafta": "2016-12-18",
+    "orta": 7.799
+   },
+   {
+    "hafta": "2016-12-25",
+    "orta": 7.599
+   },
+   {
+    "hafta": "2017-01-01",
+    "orta": 7.432
+   },
+   {
+    "hafta": "2017-01-08",
+    "orta": 7.609
+   },
+   {
+    "hafta": "2017-01-15",
+    "orta": 7.683
+   },
+   {
+    "hafta": "2017-01-22",
+    "orta": 7.652
+   },
+   {
+    "hafta": "2017-01-29",
+    "orta": 7.679
+   },
+   {
+    "hafta": "2017-02-05",
+    "orta": 7.631
+   },
+   {
+    "hafta": "2017-02-12",
+    "orta": 7.75
+   },
+   {
+    "hafta": "2017-02-19",
+    "orta": 7.742
+   },
+   {
+    "hafta": "2017-02-26",
+    "orta": 7.689
+   },
+   {
+    "hafta": "2017-03-05",
+    "orta": 7.669
+   },
+   {
+    "hafta": "2017-03-12",
+    "orta": 7.696
+   },
+   {
+    "hafta": "2017-03-19",
+    "orta": 7.544
+   },
+   {
+    "hafta": "2017-03-26",
+    "orta": 7.678
+   },
+   {
+    "hafta": "2017-04-02",
+    "orta": 7.664
+   },
+   {
+    "hafta": "2017-04-09",
+    "orta": 7.723
+   },
+   {
+    "hafta": "2017-04-16",
+    "orta": 7.731
+   },
+   {
+    "hafta": "2017-04-23",
+    "orta": 7.837
+   },
+   {
+    "hafta": "2017-04-30",
+    "orta": 7.804
+   },
+   {
+    "hafta": "2017-05-07",
+    "orta": 8.211
+   },
+   {
+    "hafta": "2017-05-14",
+    "orta": 8.605
+   },
+   {
+    "hafta": "2017-05-21",
+    "orta": 8.157
+   },
+   {
+    "hafta": "2017-05-28",
+    "orta": 8.091
+   },
+   {
+    "hafta": "2017-06-04",
+    "orta": 8.609
+   },
+   {
+    "hafta": "2017-06-11",
+    "orta": 8.141
+   },
+   {
+    "hafta": "2017-06-18",
+    "orta": 7.941
+   },
+   {
+    "hafta": "2017-06-25",
+    "orta": 8.026
+   },
+   {
+    "hafta": "2017-07-02",
+    "orta": 7.72
+   },
+   {
+    "hafta": "2017-07-09",
+    "orta": 7.665
+   },
+   {
+    "hafta": "2017-07-16",
+    "orta": 7.783
+   },
+   {
+    "hafta": "2017-07-23",
+    "orta": 7.684
+   },
+   {
+    "hafta": "2017-07-30",
+    "orta": 7.888
+   },
+   {
+    "hafta": "2017-08-06",
+    "orta": 7.925
+   },
+   {
+    "hafta": "2017-08-13",
+    "orta": 8.204
+   },
+   {
+    "hafta": "2017-08-20",
+    "orta": 7.962
+   },
+   {
+    "hafta": "2017-08-27",
+    "orta": 8.608
+   },
+   {
+    "hafta": "2017-09-03",
+    "orta": 8.014
+   },
+   {
+    "hafta": "2017-09-10",
+    "orta": 8.424
+   },
+   {
+    "hafta": "2017-09-17",
+    "orta": 8.503
+   },
+   {
+    "hafta": "2017-09-24",
+    "orta": 8.425
+   },
+   {
+    "hafta": "2017-10-01",
+    "orta": 8.761
+   },
+   {
+    "hafta": "2017-10-08",
+    "orta": 8.105
+   },
+   {
+    "hafta": "2017-10-15",
+    "orta": 7.738
+   },
+   {
+    "hafta": "2017-10-22",
+    "orta": 8.39
+   },
+   {
+    "hafta": "2017-10-29",
+    "orta": 7.777
+   },
+   {
+    "hafta": "2017-11-05",
+    "orta": 7.761
+   },
+   {
+    "hafta": "2017-11-12",
+    "orta": 7.734
+   },
+   {
+    "hafta": "2017-11-19",
+    "orta": 7.731
+   },
+   {
+    "hafta": "2017-11-26",
+    "orta": 7.499
+   },
+   {
+    "hafta": "2017-12-03",
+    "orta": 7.677
+   },
+   {
+    "hafta": "2017-12-10",
+    "orta": 7.819
+   },
+   {
+    "hafta": "2017-12-17",
+    "orta": 7.716
+   },
+   {
+    "hafta": "2017-12-24",
+    "orta": 7.521
+   },
+   {
+    "hafta": "2017-12-31",
+    "orta": 7.295
+   }
+  ],
+  "gecis": [
+   {
+    "tarih": "2016-03-13",
+    "once": 7.88,
+    "sonra": 7.8,
+    "fark": -0.08
+   },
+   {
+    "tarih": "2016-11-06",
+    "once": 7.82,
+    "sonra": 7.82,
+    "fark": 0.0
+   },
+   {
+    "tarih": "2017-03-12",
+    "once": 7.69,
+    "sonra": 7.67,
+    "fark": -0.02
+   },
+   {
+    "tarih": "2017-11-05",
+    "once": 7.77,
+    "sonra": 7.7,
+    "fark": -0.07
+   }
+  ],
+  "maks_kayma": 0.08
+ },
+ "calisma": {
+  "baslangic": 8,
+  "bitis": 20,
+  "saat": 13,
+  "gece_taban": 26.0,
+  "gunduz_plato": 39.0,
+  "tepe_saat": 15,
+  "tepe": 39.1,
+  "tepe_gece": 1.51,
+  "hafta_sonu_orani": 84.0,
+  "taban_pay": 76.9
+ },
+ "yakit": {
+  "chilledwater": {
+   "sayac": 87,
+   "gecerli": 86,
+   "sifir_pay": 34.9,
+   "yaz_kis": 10.45,
+   "elenen": 1,
+   "sic_kor": 0.821,
+   "sic_kor_once": -0.145,
+   "aylik": [
+    0.21,
+    0.22,
+    0.24,
+    0.57,
+    1.24,
+    2.06,
+    2.32,
+    2.15,
+    1.77,
+    0.72,
+    0.31,
+    0.2
+   ]
+  },
+  "steam": {
+   "sayac": 97,
+   "gecerli": 96,
+   "sifir_pay": 15.6,
+   "yaz_kis": 0.48,
+   "elenen": 1,
+   "sic_kor": -0.819,
+   "sic_kor_once": 0.057,
+   "aylik": [
+    1.56,
+    1.39,
+    1.09,
+    0.87,
+    0.7,
+    0.71,
+    0.73,
+    0.75,
+    0.72,
+    0.83,
+    1.08,
+    1.57
+   ]
+  }
+ },
+ "cerceve": {
+  "satir": 17544,
+  "kwh_eksik": 0,
+  "kwh_2016": 297412885,
+  "kwh_2017": 294394667,
+  "sqm": 1712235
+ },
+ "sozluk": [
+  [
+   "timestamp",
+   "Tarih-saat",
+   "Saatlik damga",
+   "2016-01-01 00:00 – 2017-12-31 23:00 arası <strong>kesintisiz 17 544 saat</strong>. Yaz saati geçişi damgada görünmüyor (karar 3–4).",
+   "17 544 saat"
+  ],
+  [
+   "building_id",
+   "Bina",
+   "Kod",
+   "<code>Saha_kullanım_ad</code> biçiminde. Gerçek bina adı değil, veri setinin verdiği takma ad. Hog sahasının 163 binası var.",
+   "163 bina"
+  ],
+  [
+   "sütun başlığı",
+   "Sayaç",
+   "Kod",
+   "Her bina için bir sayaç sütunu. Elektrik, soğutma suyu ve buhar ayrı dosyalarda; bir binanın birden çok sayacı olabilir.",
+   "152 elektrik sayacı"
+  ],
+  [
+   "değer",
+   "Tüketim",
+   "kWh (elektrik)",
+   "Saatlik tüketim. Soğutma suyu ve buharın birimi doğrulanamadığı için bu iki yakıt mutlak olarak kullanılmadı (karar 2).",
+   "297.4 GWh/yıl"
+  ],
+  [
+   "airTemperature",
+   "Dış sıcaklık",
+   "°C",
+   "Sahanın meteoroloji istasyonundan saatlik dış hava sıcaklığı. Baz çizgisinin ana açıklayıcı değişkeni.",
+   "-28.9 – 35.6 °C"
+  ],
+  [
+   "sqm",
+   "Alan büyüklüğü",
+   "m²",
+   "Bina brüt kapalı alanı. Alan başına tüketimin (EUI) paydası. Metaveride %100 dolu.",
+   "1 712 235 m²"
+  ],
+  [
+   "primaryspaceusage",
+   "Kullanım tipi",
+   "Kategorik",
+   "EnergyStar bina tipi (ofis, eğitim, yurt, otopark…). Binalar arası kıyası anlamlı kılan tek sınıflama.",
+   "13 tip"
+  ],
+  [
+   "<em>türetildi</em>",
+   "Çalışma takvimi",
+   "Mantıksal",
+   "Veride <strong>yok</strong>. Hafta içi medyan profilin gece tabanı ile gündüz platosu arasındaki orta noktayı geçtiği saat aralığından türetildi (karar 10).",
+   "08:00 – 20:00"
+  ],
+  [
+   "<em>türetildi</em>",
+   "Derece-saat",
+   "°C·saat",
+   "18 °C tabanına göre ısıtma (HDH) ve soğutma (CDH) derece-saati. Hava düzeltmeli kıyasın girdisi.",
+   "taban 18 °C"
+  ],
+  [
+   "<em>türetildi</em>",
+   "Hafta saati",
+   "0–167",
+   "Haftanın 168 saatinin her biri ayrı bir kimlik. Baz çizgisi modelinin çalışma takvimini temsil etme biçimi.",
+   "168 dilim"
+  ]
+ ],
+ "sozluk_yok": [
+  [
+   "Enerji fiyatı / tarife",
+   "<strong>Veride yok.</strong> Hiçbir birim fiyat, güç (talep) bedeli veya tarife bilgisi bulunmuyor. Bu yüzden tüm tasarruf tahminleri <strong>kWh cinsindendir</strong>; rapor hiçbir yerde para tutarı vermez."
+  ],
+  [
+   "Çalışma takvimi, tatil, doluluk",
+   "<strong>Veride yok.</strong> Vardiya, akademik takvim, resmî tatil veya doluluk kaydı yok. Çalışma saatleri tüketimin kendisinden türetildi; yani 'bina boşken yanan yük' ölçüsü kısmen döngüsel bir çıkarıma dayanıyor."
+  ],
+  [
+   "Alt sayaç / uç kullanım kırılımı",
+   "<strong>Veride yok.</strong> Bir binanın elektriğinin ne kadarı aydınlatma, ne kadarı havalandırma, soğutma veya sunucu, bilinemiyor. Tasarruf fırsatları bu yüzden uç kullanıma değil, <em>zaman örüntüsüne</em> dayandırıldı."
+  ],
+  [
+   "Bina işletme olayları",
+   "<strong>Veride yok.</strong> Tadilat, kapanış, ekipman arızası veya kontrol ayarı değişikliği kaydı yok. Olağandışı dönemler bu yüzden <strong>anomali</strong> olarak adlandırılır; 'arıza' veya 'israf' denmez."
+  ],
+  [
+   "İç ortam koşulları",
+   "<strong>Veride yok.</strong> İç sıcaklık, CO₂ veya konfor şikâyeti kaydı yok. Bir düşüşün verimlilikten mi konfordan feragatten mi geldiği ayırt edilemez."
+  ],
+  [
+   "Sayaç kalibrasyon / değişim kaydı",
+   "<strong>Veride yok.</strong> Seviye kaymaları ancak veriden tahmin edilebildi (karar 7); gerçekten sayaç mı değişti, bina mı değişti bilinmiyor."
+  ],
+  [
+   "Güç (kW) talebi ve güç faktörü",
+   "<strong>Veride yok.</strong> Saatlik enerji var, anlık tepe güç yok. Tepe güç yönetiminden gelecek kazanç bu veriyle hesaplanamaz."
+  ]
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "yillik_kwh": 295903776,
+ "firsat": [
+  {
+   "no": 2,
+   "baslik": "Boş saat yükü yüksek binaları hedefe çekmek",
+   "bulgu": "36 binanın boş saat yük oranı (NOLR) %80'in üzerinde; medyanları %89. Bu binalar kampüs tüketiminin %38.0'ini oluşturuyor. Kampüs medyanı %61.5, en iyi onda birlik dilim %31.3. Hedef olarak medyanın değil, ondan daha gevşek olan %70 alındı.",
+   "yontem": "T_{2} = \\sum_{b}\\left(\\dfrac{NOLR_b - 70}{100}\\right) \\times P_{b,gündüz} \\times h_{boş}",
+   "kwh": 9525977,
+   "gwh": 9.53,
+   "pay": 3.22,
+   "alt_gwh": 3.81,
+   "ust_gwh": 9.53,
+   "belirsizlik": "Bazı binalar 7/24 çalışıyor olabilir (yurt, veri merkezi, laboratuvar). Alt sınır, hedefe ancak binaların %40'ında ulaşılabildiği varsayımıdır. Hangi binanın gerçekten 7/24 çalıştığı veride yazmadığı için bu belirsizlik kapatılamaz; önce saha doğrulaması gerekir.",
+   "uygulama": "Bina bazında gece/hafta sonu programı, havalandırma saat ayarı, aydınlatma sensörü. Bina başına ayrı inceleme gerektirir.",
+   "zorluk": "orta",
+   "izleme": "Bina bazında NOLR; hedef: %80 üstü bina sayısı 36 → 0",
+   "aksiyon": "En büyük beş binada saha yürüyüşü yap, gece fiilen ne çalıştığını tespit et, sonra programla.",
+   "guven": 0.62,
+   "skor": 1.2
+  },
+  {
+   "no": 1,
+   "baslik": "Resmî tatillerde kampüs kapanmıyor",
+   "bulgu": "Beklenen bunun tersiydi, veri aksini söylüyor. Kampüs resmî tatillerde, aynı saat ve aynı sıcaklıktaki normal bir hafta içi gününe göre yalnızca <strong>%6.9</strong> daha az çekiyor. Oysa sıradan bir hafta sonunda aynı ölçümle <strong>%14.0</strong> düşüyor. Yani kampüs, kimsenin olmadığı resmî tatilde, normal bir cumartesiden <em>daha çok</em> enerji harcıyor. Bu bir kontrol açığıdır: tatil takvimi bina otomasyonuna tanımlanmamış görünüyor.",
+   "yontem": "T_{1} = (d_{hafta sonu} - d_{tatil}) \times E_{tatil,\\,yıl}",
+   "kwh": 569748,
+   "gwh": 0.57,
+   "pay": 0.19,
+   "alt_gwh": 0.34,
+   "ust_gwh": 0.57,
+   "belirsizlik": "Tatillerde kampüste hafta sonundan fazla etkinlik olabilir (yurtlar açık, bazı birimler çalışıyor). Ancak fark 7.1 puan ve 22 günün tamamında aynı yönde. Alt sınır, farkın %60'ının kapatılabildiği varsayımıdır.",
+   "uygulama": "Resmî tatil takviminin bina otomasyon sistemine hafta sonu profili olarak tanımlanması. Yatırım gerektirmez; takvim girişidir. Bu raporun en ucuz kalemi.",
+   "zorluk": "düşük",
+   "izleme": "Tatil günü ortalama yükünün, eşlenmiş hafta içi günlere oranı",
+   "aksiyon": "Gelecek yılın resmî tatil takvimini otomasyona gir, ilk tatilde ölç, tut veya geri al.",
+   "guven": 0.71,
+   "skor": 0.13
+  },
+  {
+   "no": 3,
+   "baslik": "Yaz boş saatlerinde soğutmayı kısmak",
+   "bulgu": "Fırsat 2'nin 36 binası çıkarıldıktan sonra kalan 102 binada: boş saatlerin (hafta içi 22:00–05:59 ve tüm hafta sonu) medyan yükü kışın 15.7 MWh/saat, yazın 20.3 MWh/saat — <strong>%30 daha yüksek</strong>. Kampüs boşken bile yazın fazladan 4.7 MWh/saat çekiyor.",
+   "yontem": "T_{3} = 0{,}25 \times (P_{yaz,boş} - P_{kış,boş}) \times h_{yaz,boş}",
+   "kwh": 1343745,
+   "gwh": 1.34,
+   "pay": 0.45,
+   "alt_gwh": 0.54,
+   "ust_gwh": 2.69,
+   "belirsizlik": "Fazlalığın ne kadarının gereksiz olduğu bu veriyle <strong>bilinemez</strong>: iç sıcaklık ölçümü yok, bina kütlesinin gece soğutulması meşru bir strateji olabilir. %25 katsayısı veriden türetilmedi, muhafazakâr bir seçimdir — <strong>raporun en zayıf dayanaklı tahmini budur</strong> ve aralığı bilerek geniş bırakıldı.",
+   "uygulama": "Gece soğutma ayar noktasının yükseltilmesi ve havalandırma debisinin kısılması. Konfor riski taşır; iç sıcaklık ölçümü olmadan körlemesine yapılmamalı.",
+   "zorluk": "orta",
+   "izleme": "Yaz boş saat tabanı (MWh/saat) ve kış boş saat tabanına oranı",
+   "aksiyon": "Önce üç binaya iç sıcaklık loggerı koy, bir yaz boyunca ölç, sonra ayar değiştir.",
+   "guven": 0.38,
+   "skor": 0.1
+  },
+  {
+   "no": 4,
+   "baslik": "Kendi tipinin en kötüsü olan binaları etüde almak",
+   "bulgu": "Her binayı kendi kullanım tipinin içinde kıyasladım (ofis ofisle, eğitim eğitimle). 32 bina, kendi tipinin en kötü çeyreğinde. Bu binaların tip p75'ine inmesi kâğıt üzerinde 80 GWh'e (kampüsün %27'i) denk geliyor — ama bu bir tasarruf tahmini <strong>değildir</strong>, bir üst sınırdır. EUI farkının ne kadarının verimsizlik, ne kadarının çalışma saati, doluluk yoğunluğu veya laboratuvar ekipmanı olduğu bu veriden anlaşılamaz. Bu yüzden bu kalem <strong>kWh iddia etmez</strong>; nereye bakılacağını söyler.",
+   "yontem": "\\Delta_{4} = \\sum_{b}(EUI_b - EUI_{p75}^{tip(b)})^{+} \\times A_b \\;\\;(\\text{üst sınır, tasarruf değil})",
+   "kwh": 0,
+   "gwh": 0.0,
+   "pay": 0.0,
+   "alt_gwh": 0.0,
+   "ust_gwh": 0.0,
+   "belirsizlik": "Fark 80 GWh olarak <em>ölçüldü</em> ama tasarruf olarak <strong>sayılmadı</strong>. Bina yaşı Hog sahasında hiç kayıtlı değil, alt sayaç yok, doluluk yok: farkın kaynağı ayrıştırılamıyor. Etüt yapılmadan buraya rakam yazmak, brief'in 'ölçülmemiş tasarruf uydurma' kuralını çiğnemek olurdu.",
+   "uygulama": "Bina bazında enerji etüdü. Her bina ayrı bir proje; en büyük beş bina farkın büyük kısmını taşıyor. Etüt sonucu çıkana kadar tasarruf hanesi boş kalır.",
+   "zorluk": "yüksek",
+   "izleme": "Bina bazında tip içi EUI yüzdeliği; hedef: p75 üstü bina sayısının azalması",
+   "aksiyon": "En büyük beş fazlalık binasında etüt başlat; ölçüm altyapısı olmayanlara önce alt sayaç tak.",
+   "guven": null,
+   "skor": 0.0
+  },
+  {
+   "no": 5,
+   "baslik": "Ölçüm altyapısını onarmak (doğrudan tasarruf yok)",
+   "bulgu": "14 elektrik sayacı %80 kapsam eşiğini geçemediği için tüm hesaplardan çıkarıldı; ikisi iki yıl boyunca <strong>hiç</strong> veri vermemiş. Ayrıca 2 sayaç seviye kırılması yaşıyor — soğutma suyunda tek bir sayaç (education_Janell) toplam hacmin %69'unu üretiyordu ve o çıkarılmadan önce kampüsün mevsimselliği <em>tersine</em> görünüyordu. 28 sayaçta toplam 6 563 saatlik donmuş okuma var.",
+   "yontem": "\\text{(enerji tasarrufu iddia edilmiyor)}",
+   "kwh": 0,
+   "gwh": 0.0,
+   "pay": 0.0,
+   "alt_gwh": 0.0,
+   "ust_gwh": 0.0,
+   "belirsizlik": "Bu kalemin kWh karşılığı <strong>yoktur ve uydurulmadı</strong>. Değeri, diğer dört fırsatın ölçülebilmesini sağlamasıdır. Ölçülemeyen bina için tasarruf doğrulanamaz.",
+   "uygulama": "Sayaç onarımı ve veri toplama sisteminin düzeltilmesi. Diğer tüm kalemlerin önkoşulu.",
+   "zorluk": "düşük",
+   "izleme": "Sayaç kapsam oranı (şu an %99.4) ve eşiği geçen sayaç sayısı (138/152)",
+   "aksiyon": "Hiç veri vermeyen iki sayaçla başla; seviye kırılması olan iki sayacın birimini doğrula.",
+   "guven": null,
+   "skor": 0.0
+  }
+ ],
+ "tatil_derinlik": {
+  "saat": 470,
+  "medyan": 6.9,
+  "p25": 1.3,
+  "p75": 20.1
+ },
+ "hafta_sonu_derinlik": 14.0,
+ "tatil_bulgu": {
+  "tatil_gun": 11,
+  "tatil_kwh_yil": 7985970,
+  "ters": true
+ },
+ "nolr_hedef": {
+  "hedef": 70.0,
+  "bina": 36,
+  "medyan": 88.7,
+  "bos_saat_yil": 4343,
+  "pay": 38.0
+ },
+ "gece": {
+  "kis": 15.7,
+  "yaz": 20.3,
+  "fark": 4.7,
+  "artis": 29.8,
+  "saat": 1152,
+  "oran": 25,
+  "bina": 102
+ },
+ "tip_ici": {
+  "bina": 32,
+  "ilk": [
+   {
+    "ad": "education_Janell",
+    "tip": "Education",
+    "eui": 1122,
+    "tip_p75": 311,
+    "sqm": 26718,
+    "fazla_gwh": 21.67
+   },
+   {
+    "ad": "office_Nia",
+    "tip": "Office",
+    "eui": 292,
+    "tip_p75": 150,
+    "sqm": 53614,
+    "fazla_gwh": 7.59
+   },
+   {
+    "ad": "office_Joey",
+    "tip": "Office",
+    "eui": 336,
+    "tip_p75": 150,
+    "sqm": 31275,
+    "fazla_gwh": 5.82
+   },
+   {
+    "ad": "public_Brad",
+    "tip": "Public services",
+    "eui": 393,
+    "tip_p75": 136,
+    "sqm": 22066,
+    "fazla_gwh": 5.67
+   },
+   {
+    "ad": "assembly_Maribel",
+    "tip": "Entertainment/public assembly",
+    "eui": 553,
+    "tip_p75": 160,
+    "sqm": 13306,
+    "fazla_gwh": 5.22
+   },
+   {
+    "ad": "education_Caridad",
+    "tip": "Education",
+    "eui": 503,
+    "tip_p75": 311,
+    "sqm": 24153,
+    "fazla_gwh": 4.64
+   },
+   {
+    "ad": "office_Elnora",
+    "tip": "Office",
+    "eui": 617,
+    "tip_p75": 150,
+    "sqm": 9770,
+    "fazla_gwh": 4.56
+   },
+   {
+    "ad": "office_Gustavo",
+    "tip": "Office",
+    "eui": 708,
+    "tip_p75": 150,
+    "sqm": 6582,
+    "fazla_gwh": 3.67
+   },
+   {
+    "ad": "office_Cornell",
+    "tip": "Office",
+    "eui": 201,
+    "tip_p75": 150,
+    "sqm": 62385,
+    "fazla_gwh": 3.18
+   },
+   {
+    "ad": "office_Terry",
+    "tip": "Office",
+    "eui": 256,
+    "tip_p75": 150,
+    "sqm": 24854,
+    "fazla_gwh": 2.62
+   }
+  ],
+  "fark_gwh": 80.5,
+  "fark_pay": 27.2
+ },
+ "toplam": {
+  "gwh": 11.44,
+  "alt": 4.69,
+  "ust": 12.79,
+  "pay": 3.9
+ },
+ "izleme": {
+  "yontem": "Önce-sonra ölçümü, IPMVP Seçenek C (tüm bina, fatura/sayaç düzeyi).",
+  "model": "Baz çizgisi TOWT modeli: 168 hafta-saati göstergesi + parçalı sıcaklık. 2016'da kurulup 2017'de sınandığında CVRMSE %6.9, NMBE %0.35 verdi; ASHRAE Guideline 14'ün saatlik eşikleri (%30 / ±%10) rahatça sağlanıyor.",
+  "esik": "Model belirsizliği ±%6.9 olduğundan, bir önerinin etkisi ancak kampüs toplamında %6.9 üzerindeyse tek başına kampüs sayacından görülebilir. Bu eşiğin altındaki önlemler <strong>bina bazında</strong> ölçülmelidir.",
+  "kpi": [
+   [
+    "Hafta sonu/hafta içi oranı",
+    "%84,0",
+    "Öneri 1'in doğrudan ölçütü. Haftalık.",
+    "≤ %78"
+   ],
+   [
+    "Boş saat yük oranı (NOLR), kampüs",
+    "%78,3 taban payı · bina medyanı %61,5",
+    "Öneri 2'nin ölçütü. Aylık, bina bazında.",
+    "%80 üstü bina: 28 → 0"
+   ],
+   [
+    "Yaz gece tabanı",
+    "20,3 MWh/saat",
+    "Öneri 3'ün ölçütü. Yalnızca Haziran–Ağustos.",
+    "kış tabanına göre +%27 → +%15"
+   ],
+   [
+    "Tip içi EUI yüzdeliği",
+    "32 bina p75 üstünde",
+    "Öneri 4'ün ölçütü. Yıllık, hava düzeltmeli.",
+    "p75 üstü bina sayısı azalmalı"
+   ],
+   [
+    "Sayaç kapsamı",
+    "%99,4",
+    "Öneri 5'in ölçütü ve diğer hepsinin önkoşulu. Aylık.",
+    "≥ %98, eşiği geçen sayaç 152/152"
+   ],
+   [
+    "Hava düzeltmeli yıllık değişim",
+    "%0,3",
+    "Bütün programın tek özet ölçütü. Yıllık.",
+    "negatif olmalı"
+   ]
+  ],
+  "karsilastirma": [
+   [
+    "Önce–sonra (kendi baz çizgisi)",
+    "Aynı binanın müdahale öncesi TOWT modeli, müdahale sonrası hava ve takvimle çalıştırılır; fark tasarruftur.",
+    "Ana yöntem. Kampüsün kendi geçmişi en iyi kontrol grubudur."
+   ],
+   [
+    "Müdahale edilmeyen binalar (kontrol grubu)",
+    "Öneri uygulanmayan binaların aynı dönemdeki hava düzeltmeli değişimi, müdahale edilenlerden düşülür.",
+    "Kampüs geneli etkileri (tarife, iklim, doluluk değişimi) böylece ayıklanır."
+   ],
+   [
+    "Saha kıyası (18 diğer saha)",
+    "Aynı veri setindeki diğer sahaların EUI dağılımı dış referans sağlar.",
+    "Zayıf kontrol: farklı iklim, farklı kullanım. Yalnızca bağlam."
+   ]
+  ]
+ }
+}

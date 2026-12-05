@@ -1,0 +1,1186 @@
+{
+ "saat": [
+  {
+   "saat": 0,
+   "hafta_ici": 27.8,
+   "hafta_sonu": 26.9,
+   "kis": 27.1,
+   "yaz": 34.7
+  },
+  {
+   "saat": 1,
+   "hafta_ici": 26.6,
+   "hafta_sonu": 26.2,
+   "kis": 26.1,
+   "yaz": 32.9
+  },
+  {
+   "saat": 2,
+   "hafta_ici": 26.0,
+   "hafta_sonu": 25.9,
+   "kis": 25.5,
+   "yaz": 32.3
+  },
+  {
+   "saat": 3,
+   "hafta_ici": 25.8,
+   "hafta_sonu": 25.5,
+   "kis": 25.2,
+   "yaz": 31.8
+  },
+  {
+   "saat": 4,
+   "hafta_ici": 25.6,
+   "hafta_sonu": 25.3,
+   "kis": 25.2,
+   "yaz": 31.4
+  },
+  {
+   "saat": 5,
+   "hafta_ici": 25.7,
+   "hafta_sonu": 25.3,
+   "kis": 25.3,
+   "yaz": 31.3
+  },
+  {
+   "saat": 6,
+   "hafta_ici": 26.8,
+   "hafta_sonu": 25.7,
+   "kis": 26.4,
+   "yaz": 32.9
+  },
+  {
+   "saat": 7,
+   "hafta_ici": 30.0,
+   "hafta_sonu": 26.7,
+   "kis": 29.6,
+   "yaz": 37.2
+  },
+  {
+   "saat": 8,
+   "hafta_ici": 32.9,
+   "hafta_sonu": 27.7,
+   "kis": 32.4,
+   "yaz": 41.0
+  },
+  {
+   "saat": 9,
+   "hafta_ici": 35.2,
+   "hafta_sonu": 28.4,
+   "kis": 34.7,
+   "yaz": 44.0
+  },
+  {
+   "saat": 10,
+   "hafta_ici": 36.9,
+   "hafta_sonu": 29.2,
+   "kis": 36.3,
+   "yaz": 46.4
+  },
+  {
+   "saat": 11,
+   "hafta_ici": 38.1,
+   "hafta_sonu": 30.0,
+   "kis": 37.3,
+   "yaz": 48.0
+  },
+  {
+   "saat": 12,
+   "hafta_ici": 38.7,
+   "hafta_sonu": 30.5,
+   "kis": 37.7,
+   "yaz": 48.8
+  },
+  {
+   "saat": 13,
+   "hafta_ici": 39.0,
+   "hafta_sonu": 31.1,
+   "kis": 37.9,
+   "yaz": 49.5
+  },
+  {
+   "saat": 14,
+   "hafta_ici": 39.0,
+   "hafta_sonu": 31.2,
+   "kis": 37.8,
+   "yaz": 49.9
+  },
+  {
+   "saat": 15,
+   "hafta_ici": 39.1,
+   "hafta_sonu": 31.2,
+   "kis": 37.6,
+   "yaz": 49.6
+  },
+  {
+   "saat": 16,
+   "hafta_ici": 38.7,
+   "hafta_sonu": 31.4,
+   "kis": 37.2,
+   "yaz": 49.6
+  },
+  {
+   "saat": 17,
+   "hafta_ici": 37.8,
+   "hafta_sonu": 31.3,
+   "kis": 36.4,
+   "yaz": 48.4
+  },
+  {
+   "saat": 18,
+   "hafta_ici": 36.3,
+   "hafta_sonu": 30.8,
+   "kis": 35.0,
+   "yaz": 46.4
+  },
+  {
+   "saat": 19,
+   "hafta_ici": 34.7,
+   "hafta_sonu": 30.3,
+   "kis": 33.3,
+   "yaz": 43.7
+  },
+  {
+   "saat": 20,
+   "hafta_ici": 33.5,
+   "hafta_sonu": 29.4,
+   "kis": 32.1,
+   "yaz": 42.2
+  },
+  {
+   "saat": 21,
+   "hafta_ici": 32.2,
+   "hafta_sonu": 28.9,
+   "kis": 30.9,
+   "yaz": 40.2
+  },
+  {
+   "saat": 22,
+   "hafta_ici": 30.9,
+   "hafta_sonu": 28.5,
+   "kis": 29.7,
+   "yaz": 38.2
+  },
+  {
+   "saat": 23,
+   "hafta_ici": 29.1,
+   "hafta_sonu": 27.4,
+   "kis": 28.2,
+   "yaz": 35.6
+  }
+ ],
+ "gun": [
+  {
+   "gun": "Pazartesi",
+   "gunluk_mwh": 783.3,
+   "medyan_mwh": 34.0,
+   "hafta_ici_yuzde": 98.4,
+   "tepe_mwh": 38.8
+  },
+  {
+   "gun": "Salı",
+   "gunluk_mwh": 784.9,
+   "medyan_mwh": 35.0,
+   "hafta_ici_yuzde": 101.3,
+   "tepe_mwh": 39.5
+  },
+  {
+   "gun": "Çarşamba",
+   "gunluk_mwh": 789.5,
+   "medyan_mwh": 35.1,
+   "hafta_ici_yuzde": 101.6,
+   "tepe_mwh": 39.4
+  },
+  {
+   "gun": "Perşembe",
+   "gunluk_mwh": 793.6,
+   "medyan_mwh": 34.8,
+   "hafta_ici_yuzde": 100.7,
+   "tepe_mwh": 39.3
+  },
+  {
+   "gun": "Cuma",
+   "gunluk_mwh": 777.0,
+   "medyan_mwh": 33.7,
+   "hafta_ici_yuzde": 97.4,
+   "tepe_mwh": 38.6
+  },
+  {
+   "gun": "Cumartesi",
+   "gunluk_mwh": 692.0,
+   "medyan_mwh": 29.5,
+   "hafta_ici_yuzde": 85.3,
+   "tepe_mwh": 31.9
+  },
+  {
+   "gun": "Pazar",
+   "gunluk_mwh": 677.0,
+   "medyan_mwh": 28.6,
+   "hafta_ici_yuzde": 82.8,
+   "tepe_mwh": 30.7
+  }
+ ],
+ "mevsim": [
+  {
+   "mevsim": "Kış",
+   "saat": 4344,
+   "ort_sic": -5.3,
+   "ort_mwh": 30.3,
+   "gunluk_gwh": 0.728,
+   "taban_mwh": 25.8,
+   "tepe_mwh": 37.9,
+   "pay": 22.3
+  },
+  {
+   "mevsim": "İlkbahar",
+   "saat": 4416,
+   "ort_sic": 9.4,
+   "ort_mwh": 31.0,
+   "gunluk_gwh": 0.745,
+   "taban_mwh": 25.3,
+   "tepe_mwh": 38.0,
+   "pay": 23.2
+  },
+  {
+   "mevsim": "Yaz",
+   "saat": 4416,
+   "ort_sic": 22.5,
+   "ort_mwh": 39.8,
+   "gunluk_gwh": 0.954,
+   "taban_mwh": 32.7,
+   "tepe_mwh": 49.9,
+   "pay": 29.7
+  },
+  {
+   "mevsim": "Sonbahar",
+   "saat": 4368,
+   "ort_sic": 11.4,
+   "ort_mwh": 33.7,
+   "gunluk_gwh": 0.81,
+   "taban_mwh": 26.6,
+   "tepe_mwh": 40.6,
+   "pay": 24.9
+  }
+ ],
+ "ay": [
+  {
+   "etiket": "01/16",
+   "yil": 2016,
+   "ayno": 1,
+   "gwh": 21.76,
+   "sic": -7.8,
+   "gunluk_mwh": 701.8
+  },
+  {
+   "etiket": "02/16",
+   "yil": 2016,
+   "ayno": 2,
+   "gwh": 20.98,
+   "sic": -3.7,
+   "gunluk_mwh": 723.3
+  },
+  {
+   "etiket": "03/16",
+   "yil": 2016,
+   "ayno": 3,
+   "gwh": 21.94,
+   "sic": 5.0,
+   "gunluk_mwh": 707.9
+  },
+  {
+   "etiket": "04/16",
+   "yil": 2016,
+   "ayno": 4,
+   "gwh": 21.89,
+   "sic": 8.9,
+   "gunluk_mwh": 729.6
+  },
+  {
+   "etiket": "05/16",
+   "yil": 2016,
+   "ayno": 5,
+   "gwh": 24.67,
+   "sic": 16.5,
+   "gunluk_mwh": 795.9
+  },
+  {
+   "etiket": "06/16",
+   "yil": 2016,
+   "ayno": 6,
+   "gwh": 27.58,
+   "sic": 21.9,
+   "gunluk_mwh": 919.2
+  },
+  {
+   "etiket": "07/16",
+   "yil": 2016,
+   "ayno": 7,
+   "gwh": 30.59,
+   "sic": 24.0,
+   "gunluk_mwh": 986.9
+  },
+  {
+   "etiket": "08/16",
+   "yil": 2016,
+   "ayno": 8,
+   "gwh": 31.74,
+   "sic": 22.9,
+   "gunluk_mwh": 1023.7
+  },
+  {
+   "etiket": "09/16",
+   "yil": 2016,
+   "ayno": 9,
+   "gwh": 27.18,
+   "sic": 18.6,
+   "gunluk_mwh": 906.2
+  },
+  {
+   "etiket": "10/16",
+   "yil": 2016,
+   "ayno": 10,
+   "gwh": 23.8,
+   "sic": 11.6,
+   "gunluk_mwh": 767.7
+  },
+  {
+   "etiket": "11/16",
+   "yil": 2016,
+   "ayno": 11,
+   "gwh": 22.42,
+   "sic": 6.6,
+   "gunluk_mwh": 747.3
+  },
+  {
+   "etiket": "12/16",
+   "yil": 2016,
+   "ayno": 12,
+   "gwh": 22.87,
+   "sic": -6.3,
+   "gunluk_mwh": 737.7
+  },
+  {
+   "etiket": "01/17",
+   "yil": 2017,
+   "ayno": 1,
+   "gwh": 22.57,
+   "sic": -6.1,
+   "gunluk_mwh": 728.1
+  },
+  {
+   "etiket": "02/17",
+   "yil": 2017,
+   "ayno": 2,
+   "gwh": 20.78,
+   "sic": -0.4,
+   "gunluk_mwh": 742.2
+  },
+  {
+   "etiket": "03/17",
+   "yil": 2017,
+   "ayno": 3,
+   "gwh": 22.58,
+   "sic": 1.1,
+   "gunluk_mwh": 728.3
+  },
+  {
+   "etiket": "04/17",
+   "yil": 2017,
+   "ayno": 4,
+   "gwh": 22.07,
+   "sic": 10.2,
+   "gunluk_mwh": 735.7
+  },
+  {
+   "etiket": "05/17",
+   "yil": 2017,
+   "ayno": 5,
+   "gwh": 23.92,
+   "sic": 14.9,
+   "gunluk_mwh": 771.7
+  },
+  {
+   "etiket": "06/17",
+   "yil": 2017,
+   "ayno": 6,
+   "gwh": 27.27,
+   "sic": 22.0,
+   "gunluk_mwh": 908.9
+  },
+  {
+   "etiket": "07/17",
+   "yil": 2017,
+   "ayno": 7,
+   "gwh": 30.69,
+   "sic": 24.1,
+   "gunluk_mwh": 989.9
+  },
+  {
+   "etiket": "08/17",
+   "yil": 2017,
+   "ayno": 8,
+   "gwh": 27.76,
+   "sic": 20.1,
+   "gunluk_mwh": 895.6
+  },
+  {
+   "etiket": "09/17",
+   "yil": 2017,
+   "ayno": 9,
+   "gwh": 27.56,
+   "sic": 19.5,
+   "gunluk_mwh": 918.7
+  },
+  {
+   "etiket": "10/17",
+   "yil": 2017,
+   "ayno": 10,
+   "gwh": 24.01,
+   "sic": 10.7,
+   "gunluk_mwh": 774.6
+  },
+  {
+   "etiket": "11/17",
+   "yil": 2017,
+   "ayno": 11,
+   "gwh": 22.41,
+   "sic": 1.3,
+   "gunluk_mwh": 746.9
+  },
+  {
+   "etiket": "12/17",
+   "yil": 2017,
+   "ayno": 12,
+   "gwh": 22.77,
+   "sic": -7.0,
+   "gunluk_mwh": 734.5
+  }
+ ],
+ "sicaklik": [
+  {
+   "band": "-30 – -10",
+   "alt": -30,
+   "ust": -10,
+   "saat": 1169,
+   "pay": 6.7,
+   "ort_mwh": 30.0,
+   "mesai_mwh": 34.7,
+   "dmesai_mwh": 27.6
+  },
+  {
+   "band": "-10 – 0",
+   "alt": -10,
+   "ust": 0,
+   "saat": 3127,
+   "pay": 17.8,
+   "ort_mwh": 29.9,
+   "mesai_mwh": 35.1,
+   "dmesai_mwh": 27.0
+  },
+  {
+   "band": "0 – 5",
+   "alt": 0,
+   "ust": 5,
+   "saat": 2288,
+   "pay": 13.0,
+   "ort_mwh": 30.1,
+   "mesai_mwh": 35.2,
+   "dmesai_mwh": 27.0
+  },
+  {
+   "band": "5 – 10",
+   "alt": 5,
+   "ust": 10,
+   "saat": 1979,
+   "pay": 11.3,
+   "ort_mwh": 29.7,
+   "mesai_mwh": 35.4,
+   "dmesai_mwh": 26.8
+  },
+  {
+   "band": "10 – 15",
+   "alt": 10,
+   "ust": 15,
+   "saat": 2114,
+   "pay": 12.0,
+   "ort_mwh": 30.9,
+   "mesai_mwh": 35.9,
+   "dmesai_mwh": 28.0
+  },
+  {
+   "band": "15 – 18",
+   "alt": 15,
+   "ust": 18,
+   "saat": 1441,
+   "pay": 8.2,
+   "ort_mwh": 33.0,
+   "mesai_mwh": 38.3,
+   "dmesai_mwh": 30.4
+  },
+  {
+   "band": "18 – 21",
+   "alt": 18,
+   "ust": 21,
+   "saat": 1748,
+   "pay": 10.0,
+   "ort_mwh": 36.0,
+   "mesai_mwh": 41.3,
+   "dmesai_mwh": 33.4
+  },
+  {
+   "band": "21 – 24",
+   "alt": 21,
+   "ust": 24,
+   "saat": 1735,
+   "pay": 9.9,
+   "ort_mwh": 40.3,
+   "mesai_mwh": 44.5,
+   "dmesai_mwh": 36.8
+  },
+  {
+   "band": "24 – 27",
+   "alt": 24,
+   "ust": 27,
+   "saat": 1066,
+   "pay": 6.1,
+   "ort_mwh": 43.6,
+   "mesai_mwh": 47.8,
+   "dmesai_mwh": 39.0
+  },
+  {
+   "band": "27 – 40",
+   "alt": 27,
+   "ust": 40,
+   "saat": 877,
+   "pay": 5.0,
+   "ort_mwh": 49.6,
+   "mesai_mwh": 53.1,
+   "dmesai_mwh": 43.2
+  }
+ ],
+ "donus": {
+  "band": "5 – 10",
+  "mwh": 26.8
+ },
+ "isi": {
+  "deger": [
+   27.0,
+   25.9,
+   25.7,
+   25.5,
+   25.4,
+   25.6,
+   26.7,
+   29.9,
+   32.6,
+   35.0,
+   36.8,
+   37.8,
+   38.6,
+   38.8,
+   38.8,
+   38.8,
+   38.6,
+   37.6,
+   36.2,
+   34.6,
+   33.3,
+   32.1,
+   30.9,
+   29.3,
+   28.0,
+   26.8,
+   26.1,
+   25.8,
+   25.6,
+   25.8,
+   26.9,
+   30.1,
+   33.1,
+   35.4,
+   37.0,
+   38.2,
+   39.0,
+   39.5,
+   39.4,
+   39.2,
+   38.9,
+   37.9,
+   36.3,
+   34.6,
+   33.4,
+   32.1,
+   30.7,
+   29.1,
+   27.7,
+   26.6,
+   26.0,
+   25.9,
+   25.7,
+   25.8,
+   26.7,
+   29.9,
+   32.9,
+   35.3,
+   37.1,
+   38.2,
+   38.7,
+   39.3,
+   39.1,
+   39.4,
+   39.0,
+   38.3,
+   36.7,
+   35.1,
+   33.9,
+   32.5,
+   31.2,
+   29.3,
+   28.0,
+   26.7,
+   26.0,
+   25.7,
+   25.6,
+   25.6,
+   26.7,
+   30.1,
+   32.9,
+   35.3,
+   37.1,
+   38.3,
+   38.9,
+   39.2,
+   39.3,
+   39.2,
+   38.8,
+   38.0,
+   36.6,
+   34.9,
+   33.6,
+   32.4,
+   31.0,
+   29.2,
+   27.9,
+   26.7,
+   26.1,
+   25.9,
+   25.7,
+   25.7,
+   26.8,
+   30.1,
+   32.9,
+   35.2,
+   36.7,
+   37.8,
+   38.3,
+   38.5,
+   38.5,
+   38.6,
+   38.2,
+   37.2,
+   35.4,
+   33.6,
+   32.7,
+   31.4,
+   30.1,
+   28.3,
+   27.3,
+   26.5,
+   25.9,
+   25.6,
+   25.4,
+   25.4,
+   25.8,
+   26.9,
+   28.1,
+   29.0,
+   29.9,
+   30.5,
+   31.0,
+   31.6,
+   31.7,
+   31.7,
+   31.9,
+   31.4,
+   31.1,
+   30.5,
+   29.4,
+   28.8,
+   28.2,
+   27.2,
+   26.6,
+   25.9,
+   25.7,
+   25.4,
+   25.2,
+   25.2,
+   25.5,
+   26.5,
+   27.0,
+   27.5,
+   28.0,
+   28.6,
+   29.4,
+   30.0,
+   30.2,
+   30.4,
+   30.4,
+   30.7,
+   30.4,
+   29.9,
+   29.5,
+   29.0,
+   28.5,
+   27.6
+  ],
+  "min": 25.2,
+  "maks": 39.5
+ },
+ "bina_ozet": {
+  "sayi": 138,
+  "eui_p10": 53,
+  "eui_med": 108,
+  "eui_p90": 326,
+  "nolr_med": 61.5,
+  "ilk10_pay": 46.7,
+  "ilk10_sayi": 13
+ },
+ "bina": [
+  {
+   "ad": "education_Janell",
+   "tip": "Education",
+   "sqm": 26718,
+   "gwh": 29.97,
+   "pay": 10.1,
+   "eui": 1122,
+   "nolr": 79.7,
+   "kapsam": 99.9
+  },
+  {
+   "ad": "office_Nia",
+   "tip": "Office",
+   "sqm": 53614,
+   "gwh": 15.65,
+   "pay": 5.3,
+   "eui": 292,
+   "nolr": 55.9,
+   "kapsam": 98.5
+  },
+  {
+   "ad": "office_Cornell",
+   "tip": "Office",
+   "sqm": 62385,
+   "gwh": 12.56,
+   "pay": 4.2,
+   "eui": 201,
+   "nolr": 60.3,
+   "kapsam": 99.2
+  },
+  {
+   "ad": "education_Caridad",
+   "tip": "Education",
+   "sqm": 24153,
+   "gwh": 12.14,
+   "pay": 4.1,
+   "eui": 503,
+   "nolr": 85.2,
+   "kapsam": 99.6
+  },
+  {
+   "ad": "office_Joey",
+   "tip": "Office",
+   "sqm": 31275,
+   "gwh": 10.52,
+   "pay": 3.6,
+   "eui": 336,
+   "nolr": 74.1,
+   "kapsam": 100.0
+  },
+  {
+   "ad": "education_Casandra",
+   "tip": "Education",
+   "sqm": 26033,
+   "gwh": 9.47,
+   "pay": 3.2,
+   "eui": 364,
+   "nolr": 84.4,
+   "kapsam": 100.0
+  },
+  {
+   "ad": "public_Brad",
+   "tip": "Public services",
+   "sqm": 22066,
+   "gwh": 8.67,
+   "pay": 2.9,
+   "eui": 393,
+   "nolr": 85.3,
+   "kapsam": 98.8
+  },
+  {
+   "ad": "office_Byron",
+   "tip": "Office",
+   "sqm": 80038,
+   "gwh": 8.29,
+   "pay": 2.8,
+   "eui": 104,
+   "nolr": 63.1,
+   "kapsam": 99.3
+  },
+  {
+   "ad": "assembly_Maribel",
+   "tip": "Entertainment/public assembly",
+   "sqm": 13306,
+   "gwh": 7.35,
+   "pay": 2.5,
+   "eui": 553,
+   "nolr": 58.1,
+   "kapsam": 100.0
+  },
+  {
+   "ad": "office_Terry",
+   "tip": "Office",
+   "sqm": 24854,
+   "gwh": 6.35,
+   "pay": 2.1,
+   "eui": 256,
+   "nolr": 72.9,
+   "kapsam": 99.9
+  },
+  {
+   "ad": "office_Elnora",
+   "tip": "Office",
+   "sqm": 9770,
+   "gwh": 6.03,
+   "pay": 2.0,
+   "eui": 617,
+   "nolr": 89.0,
+   "kapsam": 100.0
+  },
+  {
+   "ad": "office_Betsy",
+   "tip": "Office",
+   "sqm": 23175,
+   "gwh": 5.74,
+   "pay": 1.9,
+   "eui": 248,
+   "nolr": 69.1,
+   "kapsam": 100.0
+  },
+  {
+   "ad": "education_Sonia",
+   "tip": "Education",
+   "sqm": 17103,
+   "gwh": 5.49,
+   "pay": 1.9,
+   "eui": 321,
+   "nolr": 71.5,
+   "kapsam": 99.9
+  },
+  {
+   "ad": "assembly_Letha",
+   "tip": "Entertainment/public assembly",
+   "sqm": 50664,
+   "gwh": 5.29,
+   "pay": 1.8,
+   "eui": 104,
+   "nolr": 88.2,
+   "kapsam": 97.9
+  },
+  {
+   "ad": "education_Robert",
+   "tip": "Education",
+   "sqm": 30925,
+   "gwh": 4.88,
+   "pay": 1.6,
+   "eui": 158,
+   "nolr": 44.2,
+   "kapsam": 100.0
+  }
+ ],
+ "tip": [
+  {
+   "tip": "Office",
+   "bina": 68,
+   "sqm": 797653,
+   "gwh": 130.7,
+   "pay": 44.2,
+   "eui_med": 96,
+   "nolr_med": 54.1
+  },
+  {
+   "tip": "Education",
+   "bina": 22,
+   "sqm": 278848,
+   "gwh": 90.0,
+   "pay": 30.4,
+   "eui_med": 189,
+   "nolr_med": 68.1
+  },
+  {
+   "tip": "Entertainment/public assembly",
+   "bina": 6,
+   "sqm": 131512,
+   "gwh": 21.1,
+   "pay": 7.1,
+   "eui_med": 142,
+   "nolr_med": 57.5
+  },
+  {
+   "tip": "Public services",
+   "bina": 5,
+   "sqm": 111151,
+   "gwh": 18.3,
+   "pay": 6.2,
+   "eui_med": 96,
+   "nolr_med": 43.2
+  },
+  {
+   "tip": "Lodging/residential",
+   "bina": 10,
+   "sqm": 160624,
+   "gwh": 15.3,
+   "pay": 5.2,
+   "eui_med": 90,
+   "nolr_med": 80.9
+  },
+  {
+   "tip": "Healthcare",
+   "bina": 3,
+   "sqm": 28968,
+   "gwh": 5.6,
+   "pay": 1.9,
+   "eui_med": 201,
+   "nolr_med": 72.7
+  },
+  {
+   "tip": "Manufacturing/industrial",
+   "bina": 5,
+   "sqm": 21054,
+   "gwh": 4.8,
+   "pay": 1.6,
+   "eui_med": 250,
+   "nolr_med": 35.1
+  },
+  {
+   "tip": "Parking",
+   "bina": 7,
+   "sqm": 131771,
+   "gwh": 4.1,
+   "pay": 1.4,
+   "eui_med": 32,
+   "nolr_med": 76.3
+  },
+  {
+   "tip": "Services",
+   "bina": 4,
+   "sqm": 17609,
+   "gwh": 3.3,
+   "pay": 1.1,
+   "eui_med": 87,
+   "nolr_med": 65.6
+  },
+  {
+   "tip": "Other",
+   "bina": 3,
+   "sqm": 10810,
+   "gwh": 0.6,
+   "pay": 0.2,
+   "eui_med": 89,
+   "nolr_med": 91.7
+  },
+  {
+   "tip": "Warehouse/storage",
+   "bina": 3,
+   "sqm": 10833,
+   "gwh": 0.4,
+   "pay": 0.1,
+   "eui_med": 28,
+   "nolr_med": 88.8
+  }
+ ],
+ "nolr": {
+  "p10": 31.3,
+  "med": 61.5,
+  "p90": 89.3,
+  "yuksek": 28,
+  "dusuk": 48,
+  "yuksek_pay": 24.8,
+  "liste": [
+   {
+    "ad": "education_Caridad",
+    "tip": "Education",
+    "nolr": 85.2,
+    "gwh": 12.14,
+    "pay": 4.1
+   },
+   {
+    "ad": "education_Casandra",
+    "tip": "Education",
+    "nolr": 84.4,
+    "gwh": 9.47,
+    "pay": 3.2
+   },
+   {
+    "ad": "public_Brad",
+    "tip": "Public services",
+    "nolr": 85.3,
+    "gwh": 8.67,
+    "pay": 2.9
+   },
+   {
+    "ad": "office_Elnora",
+    "tip": "Office",
+    "nolr": 89.0,
+    "gwh": 6.03,
+    "pay": 2.0
+   },
+   {
+    "ad": "assembly_Letha",
+    "tip": "Entertainment/public assembly",
+    "nolr": 88.2,
+    "gwh": 5.29,
+    "pay": 1.8
+   },
+   {
+    "ad": "education_Odell",
+    "tip": "Education",
+    "nolr": 84.8,
+    "gwh": 4.67,
+    "pay": 1.6
+   },
+   {
+    "ad": "office_Sarah",
+    "tip": "Office",
+    "nolr": 83.7,
+    "gwh": 3.97,
+    "pay": 1.3
+   },
+   {
+    "ad": "lodging_Retha",
+    "tip": "Lodging/residential",
+    "nolr": 91.9,
+    "gwh": 3.11,
+    "pay": 1.1
+   },
+   {
+    "ad": "office_Rolando",
+    "tip": "Office",
+    "nolr": 86.7,
+    "gwh": 2.7,
+    "pay": 0.9
+   },
+   {
+    "ad": "office_Bill",
+    "tip": "Office",
+    "nolr": 92.1,
+    "gwh": 2.55,
+    "pay": 0.9
+   }
+  ]
+ },
+ "kiyas": [
+  {
+   "saha": "Robin",
+   "bina": 51,
+   "sqm": 307984,
+   "eui": 232.0,
+   "kapsam": 100.0
+  },
+  {
+   "saha": "Gator",
+   "bina": 62,
+   "sqm": 179896,
+   "eui": 193.4,
+   "kapsam": 93.3
+  },
+  {
+   "saha": "Eagle",
+   "bina": 98,
+   "sqm": 868981,
+   "eui": 187.8,
+   "kapsam": 96.8
+  },
+  {
+   "saha": "Peacock",
+   "bina": 36,
+   "sqm": 309837,
+   "eui": 177.4,
+   "kapsam": 99.8
+  },
+  {
+   "saha": "Bear",
+   "bina": 85,
+   "sqm": 783372,
+   "eui": 175.5,
+   "kapsam": 98.5
+  },
+  {
+   "saha": "Hog",
+   "bina": 140,
+   "sqm": 1730261,
+   "eui": 173.1,
+   "kapsam": 99.4
+  },
+  {
+   "saha": "Rat",
+   "bina": 264,
+   "sqm": 1813251,
+   "eui": 147.3,
+   "kapsam": 99.1
+  },
+  {
+   "saha": "Fox",
+   "bina": 134,
+   "sqm": 1236651,
+   "eui": 144.4,
+   "kapsam": 99.3
+  },
+  {
+   "saha": "Cockatoo",
+   "bina": 109,
+   "sqm": 868586,
+   "eui": 136.4,
+   "kapsam": 91.5
+  },
+  {
+   "saha": "Bull",
+   "bina": 119,
+   "sqm": 1613917,
+   "eui": 115.9,
+   "kapsam": 97.4
+  },
+  {
+   "saha": "Wolf",
+   "bina": 36,
+   "sqm": 265348,
+   "eui": 115.5,
+   "kapsam": 99.6
+  },
+  {
+   "saha": "Bobcat",
+   "bina": 22,
+   "sqm": 146975,
+   "eui": 100.1,
+   "kapsam": 89.9
+  },
+  {
+   "saha": "Panther",
+   "bina": 93,
+   "sqm": 735212,
+   "eui": 92.2,
+   "kapsam": 80.9
+  },
+  {
+   "saha": "Lamb",
+   "bina": 132,
+   "sqm": 475669,
+   "eui": 43.9,
+   "kapsam": 96.9
+  }
+ ],
+ "kiyas_ozet": {
+  "saha": 14,
+  "medyan_eui": 145.9,
+  "hog_sira": 6
+ }
+}
