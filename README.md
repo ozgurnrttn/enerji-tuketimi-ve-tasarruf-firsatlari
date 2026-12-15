@@ -10,7 +10,7 @@ Bir üniversite kampüsünün **sayaçlı 138 binasında iki yıl boyunca saatli
 | **Veri** | [Building Data Genome Project 2](https://github.com/buds-lab/building-data-genome-project-2) · Miller ve ark., *Sci Data* 7, 368 (2020) · CC BY-SA 4.0 |
 | **Kapsam** | 19 sahadan biri (&ldquo;Hog&rdquo; kampüsü) · 163 bina · 1 712 235 m² · 138 geçerli sayaç · 2016–2017 saatlik |
 | **Çıktı** | `rapor.html` — ~208 KB, 13 bölüm, 16 gömülü SVG, 17 tablo, Türkçe, mobil uyumlu |
-| **Araçlar** | Python · pandas · numpy · elle yazılmış SVG · elle yazılmış LaTeX→HTML dizgisi |
+| **Araçlar** | Python · Pandas · numpy · elle yazılmış SVG · elle yazılmış LaTeX→HTML dizgisi |
 
 ## Rapor ne yapıyor
 
