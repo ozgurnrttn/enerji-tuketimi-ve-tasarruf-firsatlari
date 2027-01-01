@@ -22,7 +22,7 @@ Bir üniversite kampüsünün **sayaçlı 138 binasında iki yıl boyunca saatli
 | **Bulgu** | Kampüs hiç kapanmıyor: tüketimin %78,3'ü binalar boşken akan taban yükten geliyor. 2017'deki %1,0'lık düşüş hava düzeltilince +%0,3'e dönüyor. Gözlenen verilere dayanan beş fırsatın toplamı yılda 11,4 GWh, kampüs tüketiminin %3,9'u. |
 | **Önerilen aksiyon** | Boş saat yükü %80'in üstündeki 36 binayı %70 hedefine çekmek (9,5 GWh), yaz boş saatlerinde soğutmayı kısmak, resmi tatil takvimini bina otomasyonuna tanımlamak; tasarrufu hava düzeltmeli olarak ölçmek ve önce sayaç altyapısını onarmak. |
 
-Ayrıntılı anlatım: [ozgurnurettinozturk.com/enerji-tuketimi-ve-tasarruf-firsatlari](https://ozgurnurettinozturk.com/enerji-tuketimi-ve-tasarruf-firsatlari)
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/enerji-tuketimi-ve-tasarruf-firsatlari](https://ozgurnurettinozturk.com/projeler/enerji-tuketimi-ve-tasarruf-firsatlari)
 <!-- /ozet -->
 
 ## Rapor ne yapıyor
